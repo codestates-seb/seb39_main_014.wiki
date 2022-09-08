@@ -1,9 +1,9 @@
-# * 프로젝트 요구사항
+# [1] 프로젝트 요구사항
 
 <br>
 
 
-## Bare minimum requirements
+## 1. Bare minimum requirements
 
 - 랜딩 페이지
   - 메인 페이지 (사용자 진입시 보이는 화면 index.html)
