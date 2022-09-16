@@ -1,3 +1,5 @@
+## 수풀
+
 ## 팀 규칙
 * [기술 스택](https://github.com/codestates-seb/seb39_main_014/wiki/%F0%9F%93%9C-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8#%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D)
 * [화면 정의서](https://github.com/codestates-seb/seb39_main_014/wiki/%F0%9F%93%9C-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8#%ED%99%94%EB%A9%B4-%EC%A0%95%EC%9D%98%EC%84%9C)
