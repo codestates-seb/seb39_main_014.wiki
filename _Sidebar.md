@@ -10,4 +10,8 @@
 * 🔨 [사용자 요구사항 정의서](https://docs.google.com/spreadsheets/d/1NmpGNddYCKSjMZONwPeiW7ZcN_sEq_GDCnGrnq-4zIY/edit#gid=1983389426)
 * 🧾 [API 명세서](https://github.com/codestates-seb/seb39_main_014/wiki/%F0%9F%93%9C-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8#api-%EB%AA%85%EC%84%B8%EC%84%9C)
 
+## 💻 Dev-log
+- 👀 [Frontend](#)
+- 👀 [Backend](#)
+
 
