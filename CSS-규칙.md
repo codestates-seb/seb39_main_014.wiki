@@ -1,1 +1,3 @@
-test
+- styled-components 라이브러리 사용
+- className : class-name 사용
+- max-width : 1280px
