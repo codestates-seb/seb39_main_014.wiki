@@ -2,7 +2,7 @@
 
 ## 🤙 팀 규칙
 * 💬 [팀 깃 커밋 컨벤션](https://github.com/codestates-seb/seb39_main_014/wiki/%F0%9F%92%AC-%ED%8C%80-%EA%B9%83-%EC%BB%A4%EB%B0%8B-%EC%BB%A8%EB%B2%A4%EC%85%98)
-* [CSS 규칙] (https://github.com/codestates-seb/seb39_main_014/wiki/CSS-%EA%B7%9C%EC%B9%99)
+* [CSS 규칙](https://github.com/codestates-seb/seb39_main_014/wiki/CSS-%EA%B7%9C%EC%B9%99)
 
 ## 📜 프로젝트
 * 💻 [기술 스택](https://github.com/codestates-seb/seb39_main_014/wiki/%F0%9F%93%9C-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8#%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D)
