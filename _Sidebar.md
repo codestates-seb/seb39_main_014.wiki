@@ -11,7 +11,5 @@
 * 🧾 [API 명세서](https://github.com/codestates-seb/seb39_main_014/wiki/%F0%9F%93%9C-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8#api-%EB%AA%85%EC%84%B8%EC%84%9C)
 
 ## 💻 Dev-log
-- 👀 [Frontend](#)
-- 👀 [Backend](#)
-
+- 👀 [Our Dev log](https://github.com/orgs/codestates-seb/projects/185/views/1)
 
